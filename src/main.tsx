@@ -9,9 +9,10 @@ import { Admin } from './admin/Admin';
 import { NotFound } from './pages/NotFound';
 import './styles.css';
 
+
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <AuthProvider>
         <Routes>
           <Route path="/admin" element={<Admin />} />
@@ -25,7 +26,3 @@ function App() {
     </BrowserRouter>
   );
 }
-
-ReactDOM.createRoot(document.getElementById('root')!).render(
-  <React.StrictMode><App /></React.StrictMode>,
-);
