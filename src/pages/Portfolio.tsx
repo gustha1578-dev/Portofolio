@@ -21,9 +21,9 @@ export function Portfolio() {
   return (
     <main className="portfolio-page">
       <section className="portfolio-intro">
-        <div className="section-topline"><span className="eyebrow">A COLLECTION OF MOMENTS</span><span>2024 â€” {new Date().getFullYear()}</span></div>
+        <div className="section-topline"><span className="eyebrow">A COLLECTION OF MOMENTS</span><span>2024 — {new Date().getFullYear()}</span></div>
         <h1>Selected <em>works.</em></h1>
-        <p>A collection of people, places, and meaningful moments captured through photography and videography. Each frame tells a story â€” preserving the atmosphere and memories behind every experience.</p>
+        <p>A collection of people, places, and meaningful moments captured through photography and videography. Each frame tells a story — preserving the atmosphere and memories behind every experience.</p>
         <a href="#work-grid" className="portfolio-scroll">EXPLORE THE COLLECTION <ArrowDown size={14} /></a>
         <span className="portfolio-decoration">G.</span>
       </section>
@@ -53,6 +53,7 @@ export function Portfolio() {
     </main>
   );
 }
+
 
 
 
