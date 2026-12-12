@@ -23,7 +23,7 @@ export function Portfolio() {
       <section className="portfolio-intro">
         <div className="section-topline"><span className="eyebrow">A COLLECTION OF MOMENTS</span><span>2024 â€” {new Date().getFullYear()}</span></div>
         <h1>Selected <em>works.</em></h1>
-        <p>A growing collection of people, places, and the feeling between. Every frame has a story â€” take your time with them.</p>
+        <p>A collection of people, places, and meaningful moments captured through photography and videography. Each frame tells a story â€” preserving the atmosphere and memories behind every experience.</p>
         <a href="#work-grid" className="portfolio-scroll">EXPLORE THE COLLECTION <ArrowDown size={14} /></a>
         <span className="portfolio-decoration">G.</span>
       </section>
@@ -31,7 +31,7 @@ export function Portfolio() {
         <div className="filter-bar" aria-label="Filter portfolio">
           {filters.map((option) => (
             <button key={option} className={filter === option ? 'filter-chip filter-chip--active' : 'filter-chip'} onClick={() => setFilter(option)}>
-              {option === 'All' ? 'All work' : option === 'photography' ? 'Photography' : option === 'videography' ? 'Film' : option}
+              {option === 'All' ? 'All Work' : option === 'photography' ? 'Photography' : option === 'videography' ? 'Videography' : option}
             </button>
           ))}
           <span className="gallery-count">{visible.length.toString().padStart(2, '0')} STORIES</span>
@@ -53,5 +53,6 @@ export function Portfolio() {
     </main>
   );
 }
+
 
 
